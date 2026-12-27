@@ -1,0 +1,22 @@
+{
+  "title": "Numerical Project with Python: a Persian booklet for engineering students",
+  "description": "<p>A free booklet in Persian, in six short chapters: from the equation to a report that can be defended. Three small heat transfer examples are solved with Python, with checks of the order of accuracy, stability and mesh error, and with common mistakes made on purpose. Text: CC BY 4.0. Code: MIT.</p><p>Source: <a href=\"https://github.com/sharifpr-ir/python-numerical-project-guide\">https://github.com/sharifpr-ir/python-numerical-project-guide</a>. Maintained by <a href=\"https://sharifpr.ir/\">Sharif Project</a>. Written with the help of an AI assistant.</p>",
+  "creators": [
+    {
+      "name": "Sharif Project"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "upload_type": "publication",
+  "access_right": "open",
+  "keywords": [
+    "Python",
+    "numerical methods",
+    "heat transfer",
+    "verification",
+    "Persian",
+    "engineering education"
+  ],
+  "language": "fas",
+  "publication_type": "book"
+}
