@@ -79,7 +79,7 @@ def page(name, title, body, chapters):
 
 def main():
     shutil.rmtree(OUT, ignore_errors=True)
-    OUT.mkdir()
+    shutil.copytree(ROOT / "site" / "root", OUT)
     shutil.copytree(ROOT / "figures", OUT / "figures")
     shutil.copytree(ROOT / "site" / "assets", OUT / "assets")
     sources = sorted((ROOT / "chapters").glob("*.md"))
